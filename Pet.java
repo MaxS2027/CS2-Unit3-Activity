@@ -35,7 +35,19 @@ public class Pet{
     public boolean getSterile(){
         return sterile;
     }
+    public String toString(){
+        return "name:" + name + " Type : " + type + " Weight: " + weight + " Sterile: " + sterile;
+    }
     public void setName(String newName){
         this.name = newName;
+    }
+    public void setType(String newType){
+        this.type = newType;
+    }
+    public void setAge(int newAge){
+        this.age = newAge;
+    }
+    public void setSterile(boolean newSterile){
+        this.sterile = newSterile;
     }
 }
